@@ -1,0 +1,10 @@
+# Apply the exact casing written here to matching words or phrases.
+# UTF-8; one entry per line. Blank lines and comments are ignored.
+#
+# Illustrative entries. Uncomment only the rules you want to enable.
+# iPhone
+# eBay
+# macOS
+# GitHub
+# OpenAI
+# New York City

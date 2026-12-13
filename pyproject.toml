@@ -1,0 +1,15 @@
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+# Android shared storage may expose non-executable files as executable.
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["EXE002"]
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM", "C4", "RUF", "PLW", "EXE"]
+allowed-confusables = ["’", "–", "—"]

@@ -1,0 +1,8 @@
+# Force matching tokens to uppercase.
+# UTF-8; one entry per line. Blank lines and comments are ignored.
+#
+# Illustrative entries. Uncomment only the rules you want to enable.
+# NASA
+# BBC
+# USB
+# PDF
